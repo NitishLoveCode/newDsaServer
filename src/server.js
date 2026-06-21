@@ -3,7 +3,7 @@ require('dotenv').config();
 
 const http = require('http');
 const createApp = require('./app');
-const {initSocket} = require('./sockets');
+const {initSocket} = require('./sockets/index');
 const logger = require('./utils/logger');
 
 const PORT = parseInt(process.env.PORT, 10) || 30000;
